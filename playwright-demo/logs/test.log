@@ -1,0 +1,43 @@
+2025-08-28 16:12:09 [main] INFO  hook.Hook - 当前测试场景为 Login with valid credentials
+2025-08-28 16:12:31 [main] INFO  hook.Hook - 当前测试场景为 As a user, I can see the template list after I click the template button
+2025-08-28 16:13:01 [main] INFO  hook.Hook - 测试结果为FAILED
+2025-08-28 16:13:26 [main] INFO  hook.Hook - 当前测试场景为 As a user, I can see the template list after I click the template button
+2025-08-28 16:13:59 [main] INFO  hook.Hook - 测试结果为PASSED
+2025-08-28 16:58:02 [main] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-28 16:58:44 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:05:56 [main] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-29 10:06:35 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:06:35 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template list after I click the template button
+2025-08-29 10:07:03 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:07:03 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template details after I click the template name
+2025-08-29 10:08:00 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:11:53 [main] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-29 10:12:38 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:12:39 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template list after I click the template button
+2025-08-29 10:13:07 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:13:08 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template details after I click the template name
+2025-08-29 10:13:42 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:16:23 [main] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-29 10:16:51 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:16:51 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template list after I click the template button
+2025-08-29 10:17:37 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:17:37 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template details after I click the template name
+2025-08-29 10:18:35 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:30:34 [main] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-29 10:31:17 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:31:17 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template list after I click the template button
+2025-08-29 10:31:49 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:31:49 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template details after I click the template name
+2025-08-29 10:32:29 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:51:37 [main] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-29 10:52:14 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:52:14 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template list after I click the template button
+2025-08-29 10:52:41 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 10:52:41 [main] INFO  hook.Hook - Scenario Name As a user, I can see the template details after I click the template name
+2025-08-29 10:53:22 [main] INFO  hook.Hook - Test result PASSED
+2025-08-29 14:04:24 [pool-3-thread-1] INFO  hook.Hook - Scenario Name Login with valid credentials
+2025-08-29 14:05:12 [pool-3-thread-1] INFO  hook.Hook - Test result PASSED
+2025-08-29 14:05:12 [pool-3-thread-1] INFO  hook.Hook - Scenario Name As a user, I can see the template list after I click the template button
+2025-08-29 14:05:48 [pool-3-thread-1] INFO  hook.Hook - Test result PASSED
+2025-08-29 14:05:49 [pool-3-thread-1] INFO  hook.Hook - Scenario Name As a user, I can see the template details after I click the template name
+2025-08-29 14:07:00 [pool-3-thread-1] INFO  hook.Hook - Test result PASSED
