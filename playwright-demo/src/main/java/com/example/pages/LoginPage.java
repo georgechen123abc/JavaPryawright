@@ -9,6 +9,7 @@ public class LoginPage extends BasePage {
     private final Locator emailInput;
     private final Locator passwordInput;
     private final Locator submitButton;
+    private final String baseUrl;
 
     public LoginPage(Page page) {
 
@@ -17,11 +18,11 @@ public class LoginPage extends BasePage {
         emailInput = page.locator("#username");
         passwordInput = page.locator("#password");
         submitButton = page.locator("button[type='submit']");
-
+        baseUrl = "https://google.com";
     }
 
     public void navigateToLoginPage() {
-        page.navigate("https://www.qxo.com");
+        page.navigate(baseUrl);
         page.waitForTimeout(10000);
         loginButton.click();
 
@@ -35,7 +36,7 @@ public class LoginPage extends BasePage {
     }
 
     public void navigateToHomePage() {
-        page.navigate("https://www.qxo.com");
+        page.navigate(baseUrl);
     }
 
 
